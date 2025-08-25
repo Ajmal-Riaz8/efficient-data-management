@@ -1,0 +1,15 @@
+{% extends "admin/base_site.html" %}
+
+{% block content %}
+  <h1>📊 EDM Admin Dashboard</h1>
+  <div style="display: flex; gap: 2rem;">
+    <div><strong>Departments:</strong> {{ departments_count }}</div>
+    <div><strong>Employees:</strong> {{ employees_count }}</div>
+    <div><strong>Projects:</strong> {{ projects_count }}</div>
+    <div><strong>Users:</strong> {{ users_count }}</div>
+  </div>
+
+  <hr>
+
+  <a href="/admin/">🔧 Go to Full Admin Panel</a>
+{% endblock %}
